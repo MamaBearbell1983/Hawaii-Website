@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aloha auf Hawaii</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* CSS im mittelgrund */
+        .center-container {
+            display: flex;
+            flex-direction: column; /* flexible */
+            justify-content: center; /* Vertikal*/
+            align-items: center; /* horizontal */
+            min-height: 100vh; /* geh auf nummer sicher das es größen mäßig passt */
+            text-align: center; /* platziere es mittig */
+        }
+
+        .center-container img {
+            max-width: 100%; /* mach das bild kleiner */
+            max-height: 60vh; /* lass etwas platz das es größen mäßig passt */
+            object-fit: contain; /* das das bild auch größemäßig passt */
+            margin-bottom: 30px; /*platz machen zwischen bild und text*/
+        }
+
+        .center-container p {
+            margin-top: 0; /* entferne  */
+            font-family: 'Aloha Script', cursive; /* benutze aloha script */
+            color: #14929b; /* meerseblau */
+        }
+
+        nav {
+            background-color: #14929b; /* Menü-Balkenfarbe */
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Formular-Styling */
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background-color: rgba(20, 146, 155, 0.5); /* Durchsichtiger Hintergrund */
+        }
+
+        label {
+            color: white; /* Schriftfarbe passend zur Menü-Balkenfarbe */
+            margin-bottom: 10px;
+        }
+
+        input {
+            padding: 10px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.5); /* Durchsichtiger Input-Hintergrund */
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: white; /* Kontrastfarbe für den Button */
+            color: #14929b; /* Button-Schriftfarbe passend zur Menü-Balkenfarbe */
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0f7a8c; /* Dunklere Farbe bei Hover */
+            color: white; /* Schriftfarbe bei Hover ändern */
+        }
+
+        /* Positioniere das Formular oben rechts */
+        .login-form {
+            position: absolute;
+            top: 60px; /* Tiefer in den Hintergrund */
+            right: 20px;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Aloha auf Hawaii</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Startseite</a>
+        <a href="inseln.html">Inseln</a>
+        <a href="wetter.html">Wetter</a>
+        <a href="vulkan.html">Vulkan</a>
+        <a href="regestrieren.html">Regestrieren</a>
+        <a href="wettbewerb.html">Wettbewerb</a>
+        <a href="impressum.html">Impressum</a>
+    </nav>
+
+    <!-- Formular für Benutzername und Passwort -->
+    <form id="loginForm" class="login-form">
+        <label for="username">Benutzername:</label>
+        <input type="text" id="username" name="username" maxlength="20" value="Yasemin">
+        <label for="password">Passwort:</label>
+        <input type="password" id="password" name="password" maxlength="16" value="Hawaii">
+        <button type="submit">Anmelden</button>
+    </form>
+
+    <main>
+        <section>
+            <h2>Hawaii - Paradies im Pazifik</h2>
+            <div class="center-container">
+                <p style="font-family: 'Pacifico', cursive;">Entdecken Sie die Schönheit und Vielfalt der hawaiianischen Inseln.</p>
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1740753009/user_uploads/NLWPfGXkAMfVnCS/gettyimages-843803806-2048x2048-1.jpg" alt="Hula Dancer">
+                <p>Quelle: Getty Images</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="impressum.html">Impressum</a></p>
+    </footer>
+
+    <!-- JavaScript zur Eingabeprüfung -->
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Verhindert das Neuladen der Seite
+
+            // Überprüfung der Eingaben
+            var username = document.getElementById('username').value.trim();
+            var password = document.getElementById('password').value.trim();
+
+            // Hardcoded Benutzername und Passwort
+            if (username === "Yasemin" && password === "Hawaii") {
+                alert("Erfolgreich eingeloggt!");
+                window.location.href = "https://www.hawaii.com"; // Zielseite
+            } else {
+                alert("Falscher Benutzername oder falsches Passwort.");
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

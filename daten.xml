@@ -1,0 +1,15 @@
+
+<?xml version="1.0"?>
+<daten>
+    <titel>Produkte</titel>
+    <produkt>
+        <name>Lei</name>
+        <preis>19.95</preis>
+        <beschreibung>Traditionelles hawaiianisches Halsband</beschreibung>
+    </produkt>
+    <produkt>
+        <name>Ukulele</name>
+        <preis>89.99</preis>
+        <beschreibung>4-saitige Ukulele aus Mahagoni</beschreibung>
+    </produkt>
+</daten>

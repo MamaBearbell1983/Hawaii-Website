@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+        background-image: url(images/hawaii_join2.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+        /* Formular-Container */
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background:  rgba(115, 168, 168, 0.771);
+            padding: 15x;
+            border-radius: 9px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Formular */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        /* Radio-Buttons */
+        .radio-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Buttons */
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background: #ff6b6b;
+            color: white;
+        }
+
+        button[type="submit"] {
+            background: #4CAF50;
+            color: white;
+        }
+
+        /* Back-Button */
+        .back-button {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #666;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="form-container">
+        <form action="Infoblatt.html" method="post">
+            <!-- Ihre Formular-Elemente hier -->
+        </form>
+    </div>
+
+    <button onclick="window.history.back()" class="back-button">Zurück</button>
+
+
+<div class="form-group">
+    <label for="titel">Titel:</label>
+    <select id="titel" name="Titel" required>
+        <option value="">Bitte auswählen</option>
+        <option value="dr">Dr</option>
+        <option value="dr.dr">Dr.Dr</option>
+        <option value="dres">Dres</option>
+        <option value="sir">Sir</option>
+        <option value="prof">Prof</option>
+
+    </select>
+    </div>
+    <div class="form-group">
+    <label for="geschlecht">Geschlecht:</label>
+    <select id="geschlecht" name="Geschlecht" required>
+        <option value="bitte auswählen">Bitte auswählen</option>
+        <option value="weiblich">Weiblich</option>
+        <option value="männlich">Männlich</option>
+        <option value="divers">Divers</option>
+
+
+    </select>
+    </div>
+<div class="form-group">
+    <label for="vorname">Vorname:</label>
+    <input type="text" id="street" name="street" required>
+    </div>
+    <div class="form-group">
+    <label for="nachname">Nachname:</label>
+    <input type="text" id="street" name="street" required>
+    </div>
+    <label>
+        Geben Sie Ihr Geburtsdatum ein: 
+        <input type="date" id="gebdat">
+    </label>
+    <div class="form-group">
+        <label for="street">Straße:</label>
+        <input type="text" id="street" name="street" required>
+    </div>
+
+    <div class="form-group">
+        <label for="hnr">Hausnummer:</label>
+        <input type="text" id="hnr" name="hnr" required>
+    </div>
+
+    <div class="form-group">
+    <label for="plz">PLZ:</label>
+    <input type="text" id="plz" name="plz" maxlength="5" required>
+    </div>
+
+    <div class="form-group">
+        <label for="ort">Ort:</label>
+        <input type="text" id="ort" name="ort" required>
+    </div>
+
+    <div class="form-group">
+        <label for="land">Land:</label>
+        <input type="text" id="land" name="land" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">E-Mail:</label>
+    <input type="email" id="email" name="email" required>
+    </div>
+
+    <div class="form-group">
+    <label for="ziel">Reiseziel:</label>
+    <select id="ziel" name="ziel" required>
+        <option value="">Bitte auswählen</option>
+        <option value="Big Island">Big Island</option>
+        <option value="Oahu">Oahu</option>
+        <option value="Maui">Maui</option>
+        <option value="Niihau">Niihau</option>
+        <option value="Kauai">Kauai</option>
+        <option value="L Lanai">Lanai</option>
+        <option value="Molokai">Molokai</option>
+    </select>
+    </div>
+
+    <div class="form-group">
+    <label>Datenschutz:</label>
+    <input type="checkbox" id="datenschutz" name="datenschutz" required>
+    <label for="datenschutz">Ich stimme der Datenverarbeitung außerhalb der EU zu.</label>
+    </div>
+
+    <div class="form-group">
+    <label>Infoblatt:</label>
+    <div class="radio-group">
+        <input type="radio" id="einmalig" name="infoblatt" value="einmalig" required>
+        <label for="einmalig">Einmalige Reiseschilderung erhalten</label>
+        <input type="radio" id="abo" name="infoblatt" value="abo">
+        <label for="abo">Regelmäßige Infoblatt abonnieren</label>
+    </div>
+    </div>
+
+    <button type="reset">Zurücksetzen</button>
+    <button type="submit">Absenden</button>
+    <button type="back-button">Zurück</button>
+</form>
+
+
+
+</body>
+</html>

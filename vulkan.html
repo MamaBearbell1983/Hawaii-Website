@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>>Hawaii-Vulkan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #14929b;
+            color: white;
+            padding: 1em 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #72a7b1;
+            color: white;
+            padding: 0.5em 0;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5em 1em;
+            display: inline-block;
+        }
+        nav a:hover {
+            background-color: #a7fafd;
+        }
+        main {
+            padding: 1em;
+            overflow: auto; /* Für die Anordnung von Inhalten */
+        }
+        section {
+            margin-bottom: 1em;
+        }
+        img {
+            max-width: 50%; /* Bilder sind 50% der Breite des Containers */
+            height: auto;
+            display: block;
+            margin: 0 auto; /* Zentriert das Bild */
+        }
+        footer {
+            background-color: #86d0da;
+            color: white;
+            text-align: center;
+            padding: 1em 0;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        
+        /* CSS für die Slideshow */
+        .slideshow-container {
+            position: relative;
+            max-width: 600px;
+            margin: auto;
+        }
+        
+        .mySlides {
+            display: none;
+        }
+        
+        .prev, .next {
+            cursor: pointer;
+            position: absolute;
+            top: 50%;
+            width: auto;
+            margin-top: -22px;
+            padding: 16px;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            transition: 0.6s ease;
+            border-radius: 0 3px 3px 0;
+            user-select: none;
+        }
+        
+        .next {
+            right: 0;
+            border-radius: 3px 0 0 3px;
+        }
+        
+        .prev:hover, .next:hover {
+            background-color: rgba(0,0,0,0.8);
+        }
+        
+        .fade {
+            -webkit-animation-name: fade;
+            -webkit-animation-duration: 1.5s;
+            animation-name: fade;
+            animation-duration: 1.5s;
+        }
+        
+        @-webkit-keyframes fade {
+            from {opacity: .4}
+            to {opacity: 1}
+        }
+        
+        @keyframes fade {
+            from {opacity: .4}
+            to {opacity: 1}
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <img src="https://pplx-res.cloudinary.com/image/upload/v1740748077/user_uploads/DUadZRJcxVocLHI/Flag_of_Hawaii.jpg" alt="Flagge von Hawaii" style="width:100px; height:auto;">
+        <h1 style="font-family: Arial, sans-serif;">Hawaii - Vulkane</h1>
+    </header>
+    
+    <nav>
+        <a href="index.html">Startseite</a>
+        <a href="inseln.html">Inseln</a>
+        <a href="wetter.html">Wetter</a>
+        <a href="vulkan.html">Vulkan</a>
+        <a href="regestrieren.html">Registrieren</a>
+        <a href="wettbewerb.html">Wettbewerb</a>
+        <a href="impressum.html">Impressum</a>
+    </nav>
+
+    <main>
+        <section id="vulkan">
+            <h2>Aktiver Vulkan: Mauna Loa</h2>
+            <p>Der Mauna Loa ist der größte aktive Vulkan der Erde. Seit dem Ausbruch im Jahr 1984 bahnen sich riesige Lavaströme ihren Weg über die Insel.</p>
+            
+            <!-- Slideshow Container -->
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1740750455/user_uploads/uFIWYHycpsjgGsV/volcano-7991487_1280.jpg" style="width:100%">
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1740750459/user_uploads/nUsojDUIWmxLlZn/hawaii-kilauea-vulkan-100.jpg" style="width:100%">
+                </div>
+
+<!-- Fügen Sie den Embed-Code hier ein -->
+<section id="live-camera">
+    <h2>Live-Kamera: Kīlauea</h2>
+    <!-- Hier kommt der Embed-Code hin -->
+    <iframe width="560" height="315" src="https://www.vulkane.net/blogmobil/kilauea-live" frameborder="0" allowfullscreen></iframe>
+    <p>Quelle: Vulkane.net</p>
+</section>
+
+<!-- Oder für die USGS-Seite, falls diese direkt einen Embed-Code bietet -->
+<section id="usgs-live-camera">
+    <h2>Live-Kamera: USGS</h2>
+    <!-- Hier kommt der Embed-Code hin -->
+    <!-- Beispiel-Code, da kein direkter Embed-Code angegeben ist -->
+    <iframe width="560" height="315" src="https://www.usgs.gov/observatories/hvo" frameborder="0" allowfullscreen></iframe>
+    <p>Quelle: USGS</p>
+</section>
+
+
+                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+            </div>
+            <br>
+
+            <!-- YouTube Video -->
+            <h3>Video: Mauna Loa Ausbruch</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/X5jCwK0oadQ" frameborder="0" allowfullscreen></iframe>
+            <p>Quelle: YouTube (Handelsblatt)</p>
+            <p>Der unterseeische Vulkan liegt 35 km südlich von Hawaii Island und wird als zukünftige Insel betrachtet.</p>
+            
+            <!-- Loihi-Bilder -->
+            <img src="https://www.vulkane.net/vulkane/hawaii/loihi/loihi.jpg" alt="Loihi-Vulkan" style="width: 50%; margin: 10px 0;">
+            <p>Quelle: Vulkane.net</p>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="impressum.html">Impressum</a></p>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        showSlides();
+
+        function showSlides() {
+            let i;
+            let slides = document.getElementsByClassName("mySlides");
+            for (i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            slides[slideIndex-1].style.display = "block";
+            setTimeout(showSlides, 2000); // Wechselt das Bild alle 2 Sekunden
+        }
+    </script>
+</body>
+</html>
+<button onclick="window.history.back()" class="back-button">Zurück</button>
+
